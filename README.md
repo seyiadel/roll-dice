@@ -1,6 +1,6 @@
-# flutter_application_1
+# roll-dice
 
-A new Flutter project.
+A new Flutter project to learn how widgets (Stateful and Stateless) works.
 
 ## Getting Started
 
